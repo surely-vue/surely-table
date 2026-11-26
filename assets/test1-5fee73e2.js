@@ -1,0 +1,1 @@
+import{n,ak as r,a7 as a,U as m,p as s}from"./vue-9e5ab6fe.js";import p from"./test-3c68e5ae.js";import"./index-2a2c4e6b.js";import"./antdv-4aac5f22.js";var x=n({__name:"test1",setup:function(o){var e=r({setup:function(){return function(){return s(p)}}});return customElements.define("my-example",e),function(t,i){return a(),m("my-example")}}});export{x as default};
